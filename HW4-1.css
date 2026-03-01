@@ -1,0 +1,46 @@
+header{
+    justify-items: center;
+    margin-bottom: 80px;
+}
+#p1{
+    width:50%;
+}
+header h1{
+    font-family: sans-serif;
+}
+header p{
+    font-weight: 300;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+main{
+    display: flex;
+    justify-content: space-around;
+}
+.card{
+    border: 2px rgb(224, 224, 224) solid;
+    border-radius: 5px;
+    padding: 20px;
+    border-top: 3px solid goldenrod;
+}
+i{
+    font-size: 35px;
+    border-bottom: 4px solid goldenrod;
+    padding: 10px;
+}
+.icon{
+    text-align: center;
+}
+main p{
+    width: 270px;
+    text-align: left;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(110, 110, 110);
+
+}
+main h1{
+    text-align: center;
+    text-shadow: 1px 1px 2px;
+    font-size: 25px;
+    font-family: sans-serif;
+}
